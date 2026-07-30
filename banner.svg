@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f24"/>
+      <stop offset="0.55" stop-color="#0d1330"/>
+      <stop offset="1" stop-color="#131a3d"/>
+    </linearGradient>
+    <linearGradient id="scrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0f24" stop-opacity="0.96"/>
+      <stop offset="0.62" stop-color="#0a0f24" stop-opacity="0.80"/>
+      <stop offset="1" stop-color="#0a0f24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="iarea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fb7185" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.5" stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1280" height="360" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1278" height="358" rx="21" fill="none" stroke="#33407a" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- phase bands -->
+  <rect x="90"  y="70" width="336" height="230" fill="#38bdf8" fill-opacity="0.035"/>
+  <rect x="426" y="70" width="300" height="230" fill="#f0abfc" fill-opacity="0.045"/>
+  <rect x="726" y="70" width="464" height="230" fill="#34d399" fill-opacity="0.035"/>
+
+  <!-- grid -->
+  <line x1="90" y1="110" x2="1190" y2="110" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/><line x1="90" y1="148" x2="1190" y2="148" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/><line x1="90" y1="186" x2="1190" y2="186" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/><line x1="90" y1="224" x2="1190" y2="224" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/><line x1="90" y1="262" x2="1190" y2="262" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/><line x1="90" y1="300" x2="1190" y2="300" stroke="#2a3566" stroke-width="1" stroke-opacity="0.35"/>
+
+  <!-- curves -->
+  <path d="M 90.0,298.9 L 103.8,297.8 L 117.6,295.7 L 131.4,291.5 L 145.2,283.6 L 159.0,269.1 L 172.8,244.3 L 186.7,206.2 L 200.5,157.9 L 214.3,110.9 L 228.1,79.5 L 241.9,70.0 L 255.7,78.8 L 269.5,98.6 L 283.3,123.0 L 297.1,147.9 L 310.9,171.3 L 324.7,192.2 L 338.5,210.4 L 352.3,225.8 L 366.2,238.8 L 380.0,249.7 L 393.8,258.7 L 407.6,266.2 L 421.4,272.3 L 435.2,277.3 L 449.0,281.5 L 462.8,284.9 L 476.6,287.7 L 490.4,289.9 L 504.2,291.8 L 518.0,293.3 L 531.8,294.5 L 545.6,295.5 L 559.5,296.4 L 573.3,297.0 L 587.1,297.6 L 600.9,298.0 L 614.7,298.4 L 628.5,298.7 L 642.3,298.9 L 656.1,299.1 L 669.9,299.3 L 683.7,299.4 L 697.5,299.5 L 711.3,299.6 L 725.1,299.7 L 739.0,299.7 L 752.8,299.8 L 766.6,299.8 L 780.4,299.9 L 794.2,299.9 L 808.0,299.9 L 821.8,299.9 L 835.6,299.9 L 849.4,300.0 L 863.2,300.0 L 877.0,300.0 L 890.8,300.0 L 904.6,300.0 L 918.5,300.0 L 932.3,300.0 L 946.1,300.0 L 959.9,300.0 L 973.7,300.0 L 987.5,300.0 L 1001.3,300.0 L 1015.1,300.0 L 1028.9,300.0 L 1042.7,300.0 L 1056.5,300.0 L 1070.3,300.0 L 1084.1,300.0 L 1097.9,300.0 L 1111.8,300.0 L 1125.6,300.0 L 1139.4,300.0 L 1153.2,300.0 L 1167.0,300.0 L 1180.8,300.0 L 1180.8,300 L 90.0,300 Z" fill="url(#iarea)"/>
+  <path d="M 90.0,70.5 L 103.8,71.1 L 117.6,72.2 L 131.4,74.5 L 145.2,78.8 L 159.0,86.9 L 172.8,101.0 L 186.7,123.3 L 200.5,153.9 L 214.3,188.3 L 228.1,220.1 L 241.9,244.6 L 255.7,261.6 L 269.5,272.8 L 283.3,280.0 L 297.1,284.6 L 310.9,287.8 L 324.7,289.9 L 338.5,291.4 L 352.3,292.4 L 366.2,293.2 L 380.0,293.8 L 393.8,294.2 L 407.6,294.6 L 421.4,294.8 L 435.2,295.1 L 449.0,295.2 L 462.8,295.3 L 476.6,295.4 L 490.4,295.5 L 504.2,295.6 L 518.0,295.6 L 531.8,295.7 L 545.6,295.7 L 559.5,295.7 L 573.3,295.8 L 587.1,295.8 L 600.9,295.8 L 614.7,295.8 L 628.5,295.8 L 642.3,295.8 L 656.1,295.8 L 669.9,295.8 L 683.7,295.8 L 697.5,295.9 L 711.3,295.9 L 725.1,295.9 L 739.0,295.9 L 752.8,295.9 L 766.6,295.9 L 780.4,295.9 L 794.2,295.9 L 808.0,295.9 L 821.8,295.9 L 835.6,295.9 L 849.4,295.9 L 863.2,295.9 L 877.0,295.9 L 890.8,295.9 L 904.6,295.9 L 918.5,295.9 L 932.3,295.9 L 946.1,295.9 L 959.9,295.9 L 973.7,295.9 L 987.5,295.9 L 1001.3,295.9 L 1015.1,295.9 L 1028.9,295.9 L 1042.7,295.9 L 1056.5,295.9 L 1070.3,295.9 L 1084.1,295.9 L 1097.9,295.9 L 1111.8,295.9 L 1125.6,295.9 L 1139.4,295.9 L 1153.2,295.9 L 1167.0,295.9 L 1180.8,295.9" fill="none" stroke="#38bdf8" stroke-width="3" stroke-opacity="0.9" stroke-linecap="round"/>
+  <path d="M 90.0,300.0 L 103.8,299.9 L 117.6,299.6 L 131.4,299.0 L 145.2,297.9 L 159.0,295.8 L 172.8,292.0 L 186.7,285.3 L 200.5,274.6 L 214.3,259.5 L 228.1,240.7 L 241.9,220.1 L 255.7,199.4 L 269.5,180.2 L 283.3,162.9 L 297.1,148.0 L 310.9,135.2 L 324.7,124.5 L 338.5,115.5 L 352.3,108.1 L 366.2,102.0 L 380.0,96.9 L 393.8,92.8 L 407.6,89.3 L 421.4,86.6 L 435.2,84.3 L 449.0,82.4 L 462.8,80.9 L 476.6,79.6 L 490.4,78.6 L 504.2,77.8 L 518.0,77.1 L 531.8,76.6 L 545.6,76.1 L 559.5,75.7 L 573.3,75.5 L 587.1,75.2 L 600.9,75.0 L 614.7,74.8 L 628.5,74.7 L 642.3,74.6 L 656.1,74.5 L 669.9,74.4 L 683.7,74.4 L 697.5,74.3 L 711.3,74.3 L 725.1,74.3 L 739.0,74.2 L 752.8,74.2 L 766.6,74.2 L 780.4,74.2 L 794.2,74.2 L 808.0,74.2 L 821.8,74.2 L 835.6,74.2 L 849.4,74.2 L 863.2,74.1 L 877.0,74.1 L 890.8,74.1 L 904.6,74.1 L 918.5,74.1 L 932.3,74.1 L 946.1,74.1 L 959.9,74.1 L 973.7,74.1 L 987.5,74.1 L 1001.3,74.1 L 1015.1,74.1 L 1028.9,74.1 L 1042.7,74.1 L 1056.5,74.1 L 1070.3,74.1 L 1084.1,74.1 L 1097.9,74.1 L 1111.8,74.1 L 1125.6,74.1 L 1139.4,74.1 L 1153.2,74.1 L 1167.0,74.1 L 1180.8,74.1" fill="none" stroke="#34d399" stroke-width="3" stroke-opacity="0.9" stroke-linecap="round"/>
+  <path d="M 90.0,298.9 L 103.8,297.8 L 117.6,295.7 L 131.4,291.5 L 145.2,283.6 L 159.0,269.1 L 172.8,244.3 L 186.7,206.2 L 200.5,157.9 L 214.3,110.9 L 228.1,79.5 L 241.9,70.0 L 255.7,78.8 L 269.5,98.6 L 283.3,123.0 L 297.1,147.9 L 310.9,171.3 L 324.7,192.2 L 338.5,210.4 L 352.3,225.8 L 366.2,238.8 L 380.0,249.7 L 393.8,258.7 L 407.6,266.2 L 421.4,272.3 L 435.2,277.3 L 449.0,281.5 L 462.8,284.9 L 476.6,287.7 L 490.4,289.9 L 504.2,291.8 L 518.0,293.3 L 531.8,294.5 L 545.6,295.5 L 559.5,296.4 L 573.3,297.0 L 587.1,297.6 L 600.9,298.0 L 614.7,298.4 L 628.5,298.7 L 642.3,298.9 L 656.1,299.1 L 669.9,299.3 L 683.7,299.4 L 697.5,299.5 L 711.3,299.6 L 725.1,299.7 L 739.0,299.7 L 752.8,299.8 L 766.6,299.8 L 780.4,299.9 L 794.2,299.9 L 808.0,299.9 L 821.8,299.9 L 835.6,299.9 L 849.4,300.0 L 863.2,300.0 L 877.0,300.0 L 890.8,300.0 L 904.6,300.0 L 918.5,300.0 L 932.3,300.0 L 946.1,300.0 L 959.9,300.0 L 973.7,300.0 L 987.5,300.0 L 1001.3,300.0 L 1015.1,300.0 L 1028.9,300.0 L 1042.7,300.0 L 1056.5,300.0 L 1070.3,300.0 L 1084.1,300.0 L 1097.9,300.0 L 1111.8,300.0 L 1125.6,300.0 L 1139.4,300.0 L 1153.2,300.0 L 1167.0,300.0 L 1180.8,300.0" fill="none" stroke="#fb7185" stroke-width="3.4" stroke-linecap="round" filter="url(#glow)"/>
+  <circle cx="241.9" cy="70.0" r="6" fill="#fff1f2" stroke="#fb7185" stroke-width="2.5" filter="url(#glow)"/>
+
+  <!-- phase dividers -->
+  <g stroke="#c7d2fe" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="4 6">
+    <line x1="426" y1="66" x2="426" y2="304"/>
+    <line x1="726" y1="66" x2="726" y2="304"/>
+  </g>
+  <g font-size="11" font-weight="700" letter-spacing="1.5" fill="#c7d2fe" fill-opacity="0.85" text-anchor="middle">
+    <text x="258" y="58">PHASE 1</text>
+    <text x="576" y="58">PHASE 2</text>
+    <text x="958" y="58">PHASE 3</text>
+  </g>
+  <g font-size="10.5" fill="#7c88b8" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <text x="264" y="322">β₁ γ₁ N₁</text>
+    <text x="582" y="322">β₂ γ₂ N₂</text>
+    <text x="964" y="322">β₃ γ₃ N₃</text>
+  </g>
+
+  <!-- neural lattice (top-right accent) -->
+  <g><line x1="1090" y1="120" x2="1150" y2="100" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="120" x2="1150" y2="140" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="120" x2="1150" y2="180" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="120" x2="1150" y2="220" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="120" x2="1150" y2="260" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="160" x2="1150" y2="100" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="160" x2="1150" y2="140" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="160" x2="1150" y2="180" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="160" x2="1150" y2="220" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="160" x2="1150" y2="260" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="200" x2="1150" y2="100" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="200" x2="1150" y2="140" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="200" x2="1150" y2="180" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="200" x2="1150" y2="220" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="200" x2="1150" y2="260" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="240" x2="1150" y2="100" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="240" x2="1150" y2="140" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="240" x2="1150" y2="180" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="240" x2="1150" y2="220" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1090" y1="240" x2="1150" y2="260" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="100" x2="1210" y2="120" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="100" x2="1210" y2="160" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="100" x2="1210" y2="200" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="100" x2="1210" y2="240" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="140" x2="1210" y2="120" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="140" x2="1210" y2="160" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="140" x2="1210" y2="200" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="140" x2="1210" y2="240" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="180" x2="1210" y2="120" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="180" x2="1210" y2="160" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="180" x2="1210" y2="200" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="180" x2="1210" y2="240" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="220" x2="1210" y2="120" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="220" x2="1210" y2="160" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="220" x2="1210" y2="200" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="220" x2="1210" y2="240" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="260" x2="1210" y2="120" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="260" x2="1210" y2="160" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="260" x2="1210" y2="200" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><line x1="1150" y1="260" x2="1210" y2="240" stroke="#5b6b9a" stroke-width="0.6" stroke-opacity="0.28"/><circle cx="1090" cy="120" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1090" cy="160" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1090" cy="200" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1090" cy="240" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1150" cy="100" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1150" cy="140" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1150" cy="180" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1150" cy="220" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1150" cy="260" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1210" cy="120" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1210" cy="160" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1210" cy="200" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/><circle cx="1210" cy="240" r="3.2" fill="#8ea2d6" fill-opacity="0.85"/></g>
+  <text x="1150" y="292" font-size="10.5" letter-spacing="1" text-anchor="middle" fill="#8ea2d6" fill-opacity="0.8">θ-network</text>
+
+  <!-- left scrim so title breathes -->
+  <rect x="0" y="0" width="560" height="360" fill="url(#scrim)"/>
+
+  <!-- title block -->
+  <text x="70" y="120" font-size="19" letter-spacing="5" font-weight="600" fill="#8ea2d6">EPIDEMIC FORECASTING</text>
+  <text x="66" y="196" font-size="88" font-weight="800" letter-spacing="-1" fill="url(#title)">MP-PINN</text>
+  <text x="70" y="238" font-size="22" font-weight="600" fill="#e2e8f8">Multi-Phase Physics-Informed Neural Network</text>
+  <text x="70" y="266" font-size="15" fill="#9aa6cf">SIR mechanics × deep learning, recalibrated phase-by-phase</text>
+
+  <!-- equation chip -->
+  <g transform="translate(70,286)">
+    <rect x="0" y="0" width="290" height="34" rx="9" fill="#161d3f" stroke="#3a4790" stroke-opacity="0.7"/>
+    <text x="16" y="23" font-size="15" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" fill="#c7d2fe">dI/dt = β·S·I / N − γ·I</text>
+  </g>
+
+  <!-- legend -->
+  <g transform="translate(392,286)" font-size="12.5" fill="#cbd5f0">
+    <circle cx="8"  cy="8" r="5" fill="#38bdf8"/><text x="20" y="12">S</text>
+    <circle cx="52" cy="8" r="5" fill="#fb7185"/><text x="64" y="12">I</text>
+    <circle cx="92" cy="8" r="5" fill="#34d399"/><text x="104" y="12">R</text>
+  </g>
+</svg>
